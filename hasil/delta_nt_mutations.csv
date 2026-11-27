@@ -1,0 +1,11 @@
+type,ref_pos,genome_pos,change,aa_change,effect,note
+SUB,56,21618,C21618G,T19R,missense,
+SUB,284,21846,C21846T,T95I,missense,
+SUB,425,21987,G21987A,G142D,missense,
+DEL,467-472,22029-22034,del 6 nt (AGTTCA),,in-frame,tidak sejajar kodon: lihat hasil tingkat protein
+SUB,1355,22917,T22917G,L452R,missense,
+SUB,1433,22995,C22995A,T478K,missense,
+SUB,1841,23403,A23403G,D614G,missense,
+SUB,2042,23604,C23604G,P681R,missense,
+SUB,2427,23989,A23989G,P809P,silent,
+SUB,2848,24410,G24410A,D950N,missense,

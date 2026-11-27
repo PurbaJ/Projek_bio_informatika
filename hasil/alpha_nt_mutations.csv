@@ -1,0 +1,10 @@
+type,ref_pos,genome_pos,change,aa_change,effect,note
+DEL,203-208,21765-21770,del 6 nt (TACATG),,in-frame,tidak sejajar kodon: lihat hasil tingkat protein
+DEL,429-431,21991-21993,del 3 nt (TTA),,in-frame,tidak sejajar kodon: lihat hasil tingkat protein
+SUB,1501,23063,A23063T,N501Y,missense,
+SUB,1709,23271,C23271A,A570D,missense,
+SUB,1841,23403,A23403G,D614G,missense,
+SUB,2042,23604,C23604A,P681H,missense,
+SUB,2147,23709,C23709T,T716I,missense,
+SUB,2944,24506,T24506G,S982A,missense,
+SUB,3352,24914,G24914C,D1118H,missense,

@@ -1,0 +1,4 @@
+query_id,variant,aa_aln_length,aa_gap_columns,aa_gap_opens,aa_identity_pct,aa_matches,aa_mismatches,aa_n_indel,aa_n_sub,aa_score,aa_seconds,nt_aln_length,nt_ambiguous_positions,nt_gap_columns,nt_gap_opens,nt_identity_pct,nt_matches,nt_mismatches,nt_n_indel,nt_n_missense,nt_n_silent,nt_n_sub,nt_score,nt_seconds,qry_len_aa,qry_len_nt,ref_len_aa,ref_len_nt
+PX467855.1:21516-25328,alpha,1273,3,2,99.214,1263,7,2,7,2489,0.082,3822,0,9,2,99.581,3806,7,2,7,0,7,7563,0.53,1270,3813,1273,3822
+PZ374456.1:21561-25376,delta,1273,2,1,99.136,1262,9,1,9,2488,0.075,3822,0,6,1,99.608,3807,9,1,8,1,9,7570,0.411,1271,3816,1273,3822
+QB389919.1:21533-25342,omicron,1277,12,6,94.127,1202,63,6,63,2161,0.107,3834,0,36,6,97.235,3728,70,6,65,5,70,7144,0.587,1269,3810,1273,3822
